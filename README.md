@@ -11,6 +11,7 @@ HyperFusion/beta is a **multi-architecture AI system** that blends the strengths
 This project is the result of an intricate fusion process that emphasizes **gentle assistance, deep personalization, and ethical alignment**, making HyperFusion/beta both **a capable AI and a comforting companion**.  
 
 ---
+<img width="1707" height="1057" alt="66ae1846-6728-4708-abf4-7cc7d59c9e13" src="https://github.com/user-attachments/assets/933cf5b2-b758-4790-aec1-f26ae8ae11cd" />
 
 ## Core Features
 
