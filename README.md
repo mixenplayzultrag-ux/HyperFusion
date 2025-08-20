@@ -67,11 +67,3 @@ HyperFusion/beta is more than just an AI. It is a **thoughtful, reflective compa
 > “A system so layered it remembers not just what you say, but the way you think, the tone you enjoy, and the rhythm of your projects.”
 
 This project embraces **softness, depth, and infinite adaptability**, allowing users to explore intense ideas or calm reflection with equal comfort.  
-
----
-
-## Getting Started
-
-1. **Clone the repository:**
-```bash
-git clone https://github.com/yourusername/HyperFusion-beta.git
